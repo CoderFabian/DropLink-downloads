@@ -1,6 +1,7 @@
 {
   "version": "0.2.1",
   "platforms": {
-    "windows-x86_64": { "url": "https://raw.githubusercontent.com/CoderFabian/DropLink-downloads/main/DropLink_0.2.1_x64-setup.exe", "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTE04S3lVdE13WjdKWEMvbjRNRVRqSFk4ZXdZbUpzYmxXOUhYM1BHYVhlZDVmN0x4bW8ySmlxNDkwMDB3UWs0SFh2dklEQmN6R0lpS2dheHRKdVdRN0V4eDNjVUhtbHdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTYzMjgzCWZpbGU6RHJvcExpbmtfMC4yLjFfeDY0LXNldHVwLmV4ZQpnbzBFUG1aUUp5SGtlNGgwbjBBaE1LaWIrOE1nNjZVRDFVc2hLcXlMdHNIMjBReGpPMDQvclJveHZYeGk4VUhCOUJhUS85TmF4ODVwZWE5c0hQdkhEQT09Cg==" }
+    "windows-x86_64": { "url": "https://raw.githubusercontent.com/CoderFabian/DropLink-downloads/main/DropLink_0.2.1_x64-setup.exe", "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTE04S3lVdE13WjFQV0NYaFZYLzd5ejNRNkRhS2RkdkVXYjdRR0R2RFZGUWZQQWlNWmExckk4aXN5Y0dRMEZ2aW5Qak9nRmhVMDZQbGVuTFRlM2VPUEZ1NGNRd1UzY2dBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTYzNTQyCWZpbGU6RHJvcExpbmtfMC4yLjFfeDY0LXNldHVwLmV4ZQpRY1NTZDdscE1HMHdRV2dHUGQvdENZdmJpM1huK2hPN2lGelFOZGdOOVIvOTZ1bWtwN0JoU08zRWIvL0dObkdvbmY0ZTNodE1hNitWNVYwM1AyempCdz09Cg==" },
+    "darwin-aarch64": { "url": "https://raw.githubusercontent.com/CoderFabian/DropLink-downloads/main/DropLink_0.2.1_aarch64.app.tar.gz", "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTE04S3lVdE13WjFOMjBxRkxJcTRpbHNxM0VQQy82SnFVRWFPMkVMQnZ5RzVkdjNnRTBIL3VJUENXenpoanQxWjB1TDcvZ1laREJENGhoWVVqWTJrenp2WkszOXNrWmdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTYzNTQzCWZpbGU6RHJvcExpbmtfMC4yLjFfYWFyY2g2NC5hcHAudGFyLmd6CjdtaDJNY2dlTUpySEkxNGttUUI3cy9VZEVPeWNNeEI2S0Zwem5wcll3OVc4OHZzN04zRCtRMm5LRE5IWDBLTVpxVjRXVDBCaVhDV1l6TS9pcmt3M0FBPT0K" }
   }
 }
